@@ -37,6 +37,9 @@
 <path d="M0 -20 L4 -6 L0 2 L-4 -6Z" fill="#d32f2f"/><ellipse cx="0" cy="-4" rx="2.6" ry="5" fill="#1a1a1a" opacity=".9"/>
 <path d="M22 8 L26 2 L24 12Z M-22 8 L-26 2 L-24 12Z" fill="#d32f2f"/></g></g>
 <g class="chip" style="animation-delay:2.49s"><rect x="660.1" y="299.8" width="38.8" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="679.5" y="317.3" text-anchor="middle">PHP</text></g>
+<g class="chip" style="animation-delay:3.20s"><rect x="560.5" y="417.9" width="76.8" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="598.9" y="435.4" text-anchor="middle">Livewire</text></g>
+<g class="chip" style="animation-delay:3.45s"><rect x="358.9" y="140.1" width="84.4" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="401.1" y="157.6" text-anchor="middle">Alpine.js</text></g>
+<g class="chip" style="animation-delay:3.70s"><rect x="160.9" y="328.9" width="76.8" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="199.3" y="346.4" text-anchor="middle">Three.js</text></g>
 <g class="chip" style="animation-delay:2.97s"><rect x="574.1" y="348.6" width="69.2" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="608.7" y="366.1" text-anchor="middle">Laravel</text></g>
 <g class="chip" style="animation-delay:3.18s"><rect x="441.1" y="364.8" width="92.0" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="487.1" y="382.3" text-anchor="middle">JavaScript</text></g>
 <g class="chip" style="animation-delay:3.77s"><rect x="325.5" y="340.9" width="92.0" height="26" rx="13" fill="#fff5f4" stroke="#1a1a1a" stroke-width="1.4"/><text x="371.5" y="358.4" text-anchor="middle">TypeScript</text></g>

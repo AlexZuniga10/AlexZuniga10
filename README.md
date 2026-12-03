@@ -27,7 +27,7 @@
 
 ## 🛠️ Tecnologías
 
-<img src="assets/stack.svg" width="100%" alt="Sistema de tecnologías: Desarrollo (PHP, Laravel, JavaScript, TypeScript, Python, Java, C#, C++, Tailwind); Datos e infraestructura (MySQL, Supabase, Linux, cPanel/WHM, GoDaddy, SSL, Redes, Git); Sistemas y BI (SAP DTW, Bionemoney SIFCO, Power BI, ETL, KoBoToolbox, Scrum)" />
+<img src="assets/stack.svg" width="100%" alt="Sistema de tecnologías: Desarrollo (PHP, Laravel, JavaScript, TypeScript, Python, Java, C#, C++, Tailwind, Livewire, Alpine.js, Three.js); Datos e infraestructura (MySQL, Supabase, Linux, cPanel/WHM, GoDaddy, SSL, Redes, Git); Sistemas y BI (SAP DTW, Bionemoney SIFCO, Power BI, ETL, KoBoToolbox, Scrum)" />
 
 ## 📂 Proyectos
 

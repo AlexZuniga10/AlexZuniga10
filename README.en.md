@@ -27,7 +27,7 @@
 
 ## 🛠️ Tech stack
 
-<img src="assets/stack-en.svg" width="100%" alt="Tech system: Development (PHP, Laravel, JavaScript, TypeScript, Python, Java, C#, C++, Tailwind); Data & infrastructure (MySQL, Supabase, Linux, cPanel/WHM, GoDaddy, SSL, Networking, Git); Enterprise & BI (SAP DTW, Bionemoney SIFCO, Power BI, ETL, KoBoToolbox, Scrum)" />
+<img src="assets/stack-en.svg" width="100%" alt="Tech system: Development (PHP, Laravel, JavaScript, TypeScript, Python, Java, C#, C++, Tailwind, Livewire, Alpine.js, Three.js); Data & infrastructure (MySQL, Supabase, Linux, cPanel/WHM, GoDaddy, SSL, Networking, Git); Enterprise & BI (SAP DTW, Bionemoney SIFCO, Power BI, ETL, KoBoToolbox, Scrum)" />
 
 ## 📂 Projects
 
