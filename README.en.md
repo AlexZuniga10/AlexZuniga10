@@ -4,11 +4,12 @@
 
 <br/>
 
-<a href="https://github.com/AlexZuniga10"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="mailto:alexjavierzunigaflores30@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-<img src="https://komarev.com/ghpvc/?username=AlexZuniga10&label=Profile%20views&color=7c3aed&style=for-the-badge" alt="Profile views" />
+<a href="https://github.com/AlexZuniga10"><img src="https://img.shields.io/badge/GitHub-1a1a1a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="mailto:alexjavierzunigaflores30@gmail.com"><img src="https://img.shields.io/badge/Gmail-c62828?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://prendohn.com"><img src="https://img.shields.io/badge/Prendo-prendohn.com-c62828?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Prendo" /></a>
+<img src="https://komarev.com/ghpvc/?username=AlexZuniga10&label=Profile%20views&color=c62828&style=for-the-badge" alt="Profile views" />
 
-[🇪🇸 Español](README.md) · [🇬🇧 English](README.en.md)
+<a href="README.md"><img src="https://img.shields.io/badge/🇪🇸_Español-f5f5f5?style=flat-square" alt="Español" /></a> <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧_English-c62828?style=flat-square" alt="English" /></a>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -16,7 +17,7 @@
 
 ## 💻 About me
 
-<img src="assets/terminal-en.svg" width="100%" alt="Alex Zuniga, Computer Engineer and IT Officer at the Colegio Médico de Honduras. Skills: databases, Linux servers, networking, SSL, cPanel/WHM, Laravel and SAP DTW." />
+<img src="assets/terminal-en.svg" width="100%" alt="Alex Zuniga, Backend / Full Stack Developer specialized in PHP, Laravel, SQL and administrative process automation. IT Officer at the Colegio Médico de Honduras. Skills: databases, Linux servers, networking, SSL, cPanel/WHM, Laravel and SAP DTW." />
 
 > Most of my work lives in private institutional repositories; this profile does not reflect all of my contributions.
 
@@ -30,7 +31,17 @@
 
 ## 📂 Projects
 
-<img src="assets/projects-en.svg" width="100%" alt="Colegio Médico de Honduras systems: Institutional Platform, SIA Minutes, SGC Membership, Loans, Payroll, Template Loader, Registration, Branch Attendance and Repository. Personal project: San Sebastián Raceway. SAP and Bionemoney SIFCO data migration." />
+<img src="assets/projects-en.svg" width="100%" alt="Colegio Médico de Honduras systems: Institutional Platform, SIA Minutes, SGC Membership, Medical Societies (CENEMEC), Legal CMH, Sports Reservations, Loans, Payroll, Registration, Branch Attendance, Repository and Template Loader. SAP and Bionemoney SIFCO data migration." />
+
+## 🤝 Organizations
+
+<img src="assets/orgs-en.svg" width="100%" alt="Organizations: Prendo (Prendo, Prendo CV and Prendo Gaming) and Colegio Médico de Honduras." />
+
+<div align="center">
+
+[🔥 Prendo · prendohn.com](https://prendohn.com) · [🩺 Colegio Médico de Honduras](https://github.com/colegiomedicohn)
+
+</div>
 
 ## 🎓 Education & courses
 

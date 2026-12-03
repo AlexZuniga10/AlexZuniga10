@@ -19,7 +19,7 @@ H = SHIP_Y + 40
 DUR = 22.0  # segundos por ciclo
 START, END = 6.0, 84.0  # % del ciclo en que la nave recorre el calendario
 
-LEVEL_FILL = ["#161b2e", "#3b2a6b", "#6d3fd1", "#a855f7", "#22d3ee"]
+LEVEL_FILL = ["#efe7e6", "#f4b4ad", "#e0605a", "#c62828", "#1a1a1a"]
 SANS = "'Segoe UI', -apple-system, Helvetica, Arial, sans-serif"
 MONO = "Consolas, 'SFMono-Regular', Menlo, 'DejaVu Sans Mono', monospace"
 
@@ -52,12 +52,12 @@ def pct(x):
     return f"{x:.3f}%"
 
 
-def ship(color_a="#ff3b5c", color_b="#22d3ee"):
+def ship(color_a="#d32f2f", color_b="#1a1a1a"):
     # Nave original: casco en flecha, alas en delta y doble motor.
     return f'''
-    <g class="flame"><path d="M-9 13 L-6 26 L-3 13Z" fill="#ffb020"/><path d="M3 13 L6 26 L9 13Z" fill="#ffb020"/>
-      <path d="M-8 13 L-6 20 L-4 13Z" fill="#fff6c2"/><path d="M4 13 L6 20 L8 13Z" fill="#fff6c2"/></g>
-    <path d="M0 -20 L6 -4 L22 8 L22 13 L7 10 L5 14 L-5 14 L-7 10 L-22 13 L-22 8 L-6 -4Z" fill="#1f2937" stroke="{color_b}" stroke-width="1.6" stroke-linejoin="round"/>
+    <g class="flame"><path d="M-9 13 L-6 26 L-3 13Z" fill="#f59e0b"/><path d="M3 13 L6 26 L9 13Z" fill="#f59e0b"/>
+      <path d="M-8 13 L-6 20 L-4 13Z" fill="#fde68a"/><path d="M4 13 L6 20 L8 13Z" fill="#fde68a"/></g>
+    <path d="M0 -20 L6 -4 L22 8 L22 13 L7 10 L5 14 L-5 14 L-7 10 L-22 13 L-22 8 L-6 -4Z" fill="#1a1a1a" stroke="{color_b}" stroke-width="1.6" stroke-linejoin="round"/>
     <path d="M0 -20 L4 -6 L0 2 L-4 -6Z" fill="{color_a}"/>
     <ellipse cx="0" cy="-4" rx="2.6" ry="5" fill="{color_b}" opacity=".9"/>
     <path d="M22 8 L26 2 L24 12Z M-22 8 L-26 2 L-24 12Z" fill="{color_a}"/>'''
@@ -67,14 +67,14 @@ def build(grid, total, user):
     rnd = random.Random(42)
     css, body = [], []
     css.append(f"""
-  .star {{ fill: #fff; animation: tw 3s ease-in-out infinite; }}
+  .star {{ fill: #e9a9a2; animation: tw 3s ease-in-out infinite; }}
   @keyframes tw {{ 0%,100% {{ opacity:.15 }} 50% {{ opacity:.9 }} }}
   .flame {{ animation: fl .12s linear infinite alternate; transform-origin: 0 13px; }}
   @keyframes fl {{ from {{ transform: scaleY(.7) }} to {{ transform: scaleY(1.15) }} }}
   .ship {{ animation: fly {DUR}s linear infinite; }}
   .cell {{ transform-box: fill-box; transform-origin: center; }}
-  .t {{ font: 700 15px {SANS}; fill: #e6edf3; }}
-  .s {{ font: 600 12px {MONO}; fill: #8b98ad; }}
+  .t {{ font: 700 15px {SANS}; fill: #1a1a1a; }}
+  .s {{ font: 600 12px {MONO}; fill: #6e6464; }}
 """)
     x0 = PAD_X + CELL / 2
     x1 = PAD_X + (COLS - 1) * STEP + CELL / 2
@@ -94,7 +94,7 @@ def build(grid, total, user):
                     f'style="animation-delay:{rnd.uniform(0, 3):.2f}s;animation-duration:{rnd.uniform(2, 5):.1f}s"/>')
     # Planeta decorativo
     body.append(f'<circle cx="{W - 70}" cy="{H - 30}" r="46" fill="url(#planet)" opacity=".55"/>'
-                f'<ellipse cx="{W - 70}" cy="{H - 30}" rx="72" ry="12" fill="none" stroke="#a855f7" stroke-opacity=".35" stroke-width="2" transform="rotate(-14 {W - 70} {H - 30})"/>')
+                f'<ellipse cx="{W - 70}" cy="{H - 30}" rx="72" ry="12" fill="none" stroke="#c62828" stroke-opacity=".35" stroke-width="2" transform="rotate(-14 {W - 70} {H - 30})"/>')
 
     destroyed = 0
     for c in range(COLS):
@@ -111,7 +111,7 @@ def build(grid, total, user):
             body.append(f'<rect x="{cx}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="{LEVEL_FILL[0]}"/>'
                         f'<rect class="cell h{c}" x="{cx}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="{LEVEL_FILL[lvl]}"/>'
                         f'<rect class="cell h{c} f{c}" x="{cx}" y="{y}" width="{CELL}" height="{CELL}" rx="2.5" fill="#ffffff"/>'
-                        f'<circle class="b{c}" cx="{cx + CELL / 2}" cy="{y + CELL / 2}" r="10" fill="none" stroke="#ffd166" stroke-width="2"/>')
+                        f'<circle class="b{c}" cx="{cx + CELL / 2}" cy="{y + CELL / 2}" r="10" fill="none" stroke="#f59e0b" stroke-width="2"/>')
         if not hit:
             continue
         top_r = min(hit)
@@ -130,15 +130,15 @@ def build(grid, total, user):
                    f" @keyframes L{c} {{ 0%,{pct(a)} {{ opacity:0 }} {pct(a + .05)},{pct(b)} {{ opacity:1 }} {pct(b + .2)},100% {{ opacity:0 }} }}")
         lx = cx + CELL / 2
         body.append(f'<g class="l{c}"><rect x="{lx - 1.5}" y="{ly + CELL / 2}" width="3" height="{SHIP_Y - 20 - ly - CELL / 2}" rx="1.5" fill="url(#laser)"/>'
-                    f'<rect x="{lx - 4}" y="{ly + CELL / 2}" width="8" height="{SHIP_Y - 20 - ly - CELL / 2}" rx="4" fill="#22d3ee" opacity=".25"/></g>')
+                    f'<rect x="{lx - 4}" y="{ly + CELL / 2}" width="8" height="{SHIP_Y - 20 - ly - CELL / 2}" rx="4" fill="#1a1a1a" opacity=".25"/></g>')
 
     title = f'<text class="t" x="{PAD_X}" y="34">🚀 {total} contribuciones en el último año</text>'
     sub = f'<text class="s" x="{W - PAD_X}" y="34" text-anchor="end">@{user} · objetivos destruidos: {destroyed}</text>'
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Batalla espacial de contribuciones de {user}">
 <defs>
-  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0f19"/><stop offset="1" stop-color="#140d2b"/></linearGradient>
-  <linearGradient id="laser" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
-  <radialGradient id="planet" cx=".35" cy=".35"><stop offset="0" stop-color="#ff3b5c"/><stop offset="1" stop-color="#3b0a24"/></radialGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf9f8"/><stop offset="1" stop-color="#f6eeec"/></linearGradient>
+  <linearGradient id="laser" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#1a1a1a"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+  <radialGradient id="planet" cx=".35" cy=".35"><stop offset="0" stop-color="#d32f2f"/><stop offset="1" stop-color="#7f1313"/></radialGradient>
   <clipPath id="r"><rect width="{W}" height="{H}" rx="14"/></clipPath>
 </defs>
 <style>{"".join(css)}
@@ -150,7 +150,7 @@ def build(grid, total, user):
 {sub}
 <g class="ship">{ship()}</g>
 </g>
-<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="13" fill="none" stroke="#243049"/>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="13" fill="none" stroke="#ead8d5"/>
 </svg>'''
 
 

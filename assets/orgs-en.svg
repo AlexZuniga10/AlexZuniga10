@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="322" viewBox="0 0 1000 322" role="img" aria-label="Organizations &amp; associations">
+<defs>
+  <linearGradient id="bd" x1="0" x2="1"><stop offset="0" stop-color="#d32f2f"/><stop offset=".5" stop-color="#9b1c1c"/><stop offset="1" stop-color="#1a1a1a"/></linearGradient>
+  <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#e9a9a2" stop-opacity="0"/><stop offset=".5" stop-color="#e9a9a2" stop-opacity=".07"/><stop offset="1" stop-color="#e9a9a2" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+  .h { font: 800 22px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1a1a1a }
+  .sub { font: 700 15px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace; fill: #9b1c1c; letter-spacing: .5px }
+  .tag { font: 600 13px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace; fill: #6e6464 }
+  .n { font: 700 17px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1a1a1a }
+  .x { font: 13.5px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #6e6464 }
+  .li { font: 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #3d3535 }
+  .lb { font: 700 14px 'Segoe UI', -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #1a1a1a }
+  .pill { font: 700 11px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, 'DejaVu Sans Mono', monospace; fill: #fbf9f8 }
+  .em { font: 26px 'Segoe UI Emoji','Apple Color Emoji','Noto Color Emoji',sans-serif }
+  .c { opacity: 0; animation: pop .6s ease-out forwards; }
+  @keyframes pop { from { opacity:0; transform: translateY(14px) } to { opacity:1; transform: translateY(0) } }
+  .glow { animation: glow 3.5s ease-in-out infinite; }
+  @keyframes glow { 0%,100% { stroke-opacity:.25 } 50% { stroke-opacity:.9 } }
+  .sw { animation: sw 6s ease-in-out infinite; }
+  @keyframes sw { 0% { transform: translateX(-400px) } 60%,100% { transform: translateX(1100px) } }
+</style>
+<rect x="1" y="1" width="998" height="320" rx="14" fill="#fbf9f8" stroke="#ead8d5"/>
+<text class="h" x="22" y="44">Organizations &amp; associations</text>
+<text class="tag" x="978" y="44" text-anchor="end">where I take part</text>
+<g class="c" style="animation-delay:0.15s"><rect x="22.0" y="70" width="469.0" height="230" rx="12" fill="#ffffff" stroke="#ead8d5"/><rect class="glow" x="22.0" y="70" width="469.0" height="230" rx="12" fill="none" stroke="url(#bd)" stroke-width="1.5" style="animation-delay:0.0s"/><text class="em" x="40.0" y="116">🔥</text><text class="n" x="84.0" y="108">Prendo</text><text class="x" x="84.0" y="130">Get your business online</text><line x1="40.0" x2="473.0" y1="150" y2="150" stroke="#ead8d5"/><text class="li" x="40.0" y="180"><tspan fill="#9b1c1c">▸ </tspan>Prendo · websites from your phone</text><text class="li" x="40.0" y="208"><tspan fill="#9b1c1c">▸ </tspan>Prendo CV · résumé as PDF</text><text class="li" x="40.0" y="236"><tspan fill="#9b1c1c">▸ </tspan>Prendo Gaming · 25 branded games</text><rect x="40.0" y="264" width="118" height="22" rx="11" fill="#1a1a1a"/><text class="pill" x="99" y="279" text-anchor="middle">prendohn.com</text></g>
+<g class="c" style="animation-delay:0.27s"><rect x="509.0" y="70" width="469.0" height="230" rx="12" fill="#ffffff" stroke="#ead8d5"/><rect class="glow" x="509.0" y="70" width="469.0" height="230" rx="12" fill="none" stroke="url(#bd)" stroke-width="1.5" style="animation-delay:1.2s"/><text class="em" x="527.0" y="116">🩺</text><text class="n" x="571.0" y="108">Colegio Médico de Honduras</text><text class="x" x="571.0" y="130">Organization · IT Officer</text><line x1="527.0" x2="960.0" y1="150" y2="150" stroke="#ead8d5"/><text class="li" x="527.0" y="180"><tspan fill="#9b1c1c">▸ </tspan>12 institutional systems</text><text class="li" x="527.0" y="208"><tspan fill="#9b1c1c">▸ </tspan>Infrastructure, networking and SSL</text><text class="li" x="527.0" y="236"><tspan fill="#9b1c1c">▸ </tspan>SAP ⇄ Bionemoney SIFCO data</text><rect x="527.0" y="264" width="143" height="22" rx="11" fill="#1a1a1a"/><text class="pill" x="598" y="279" text-anchor="middle">colegiomedicohn</text></g>
+</svg>
