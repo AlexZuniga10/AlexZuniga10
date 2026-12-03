@@ -23,7 +23,7 @@
 
 ## 🚀 Career
 
-<img src="assets/timeline-en.svg" width="100%" alt="IT Officer, Colegio Médico de Honduras (Mar 2026 – present). Information Management Officer, Honduran Red Cross (2025 – Mar 2026). IT and Development Internship, Colegio Médico de Honduras (Oct 2024 – Jul 2025)." />
+<img src="assets/timeline-en.svg" width="100%" alt="IT Officer, Colegio Médico de Honduras (Mar 2026 – present). Full Stack Developer, Prendo (2026 – present). Information Management Officer, Honduran Red Cross (2025 – Mar 2026). IT and Development Internship, Colegio Médico de Honduras (Oct 2024 – Jul 2025)." />
 
 ## 🛠️ Tech stack
 

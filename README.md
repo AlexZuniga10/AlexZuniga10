@@ -23,7 +23,7 @@
 
 ## 🚀 Trayectoria
 
-<img src="assets/timeline.svg" width="100%" alt="Oficial de IT, Colegio Médico de Honduras (mar 2026 – presente). Oficial de Gestión de la Información, Cruz Roja Hondureña (2025 – mar 2026). Práctica Profesional en IT y Desarrollo, Colegio Médico de Honduras (oct 2024 – jul 2025)." />
+<img src="assets/timeline.svg" width="100%" alt="Oficial de IT, Colegio Médico de Honduras (mar 2026 – presente). Desarrollador Full Stack, Prendo (2026 – presente). Oficial de Gestión de la Información, Cruz Roja Hondureña (2025 – mar 2026). Práctica Profesional en IT y Desarrollo, Colegio Médico de Honduras (oct 2024 – jul 2025)." />
 
 ## 🛠️ Tecnologías
 
